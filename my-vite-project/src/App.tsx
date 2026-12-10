@@ -3,6 +3,8 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
+import moduleOne from './one.module.css'
+import moduleTwo from './two.module.css'
 
 function App() {
   // const [count, setCount] = useState(0)
@@ -22,7 +24,7 @@ function App() {
           </p>
         </div>
 
-        <h1>Vite + React</h1>
+        <h1 className={moduleOne.highlight}>Vite + React</h1>
         <a href="/another-route/">
           Go to another route
         </a>
