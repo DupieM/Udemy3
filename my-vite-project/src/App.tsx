@@ -1,10 +1,10 @@
-import { useState } from 'react'
+// import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 import moduleOne from './one.module.css'
-import moduleTwo from './two.module.css'
+// import moduleTwo from './two.module.css'
 
 function App() {
   // const [count, setCount] = useState(0)
@@ -28,6 +28,16 @@ function App() {
         <a href="/another-route/">
           Go to another route
         </a>
+
+        <ul className={moduleOne['styled-list']}>
+          <li className={moduleOne.item}>Item 1</li>
+          <li className={moduleOne.item}>Item 2</li>
+          <li className={moduleOne.item}>Item 3</li>
+        </ul>
+
+        <p className={moduleOne.item}>
+          This is NOT styled
+        </p>
 
         {/* <button
           type="button"

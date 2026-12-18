@@ -1,3 +1,9 @@
 .highlight {
-    color: blue;
+  color: blue;
+}
+
+.styled-list {
+  .item {
+    color: red;
+  }
 }
